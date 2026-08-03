@@ -5,7 +5,6 @@
 Repositório de dados e códigos analíticos do manuscrito:
 
 > **Malária na Amazônia Ocidental: Dinâmica Espaço-Temporal e Desigualdades (2012–2024)**
-> Submetido à Revista de Saúde Pública (RSP/USP), 2026.
 
 O estudo analisa a dinâmica espaço-temporal e as desigualdades sociodemográficas da malária nos 151 municípios da Amazônia Ocidental Brasileira (Acre, Amazonas, Rondônia e Roraima) entre 2012 e 2024, com projeção de cenários epidemiológicos para o período 2025–2030.
 
